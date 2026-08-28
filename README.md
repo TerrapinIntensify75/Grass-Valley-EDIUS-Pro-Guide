@@ -8,7 +8,7 @@
 
 An overview guide to **EDIUS Pro** by Grass Valley — a broadcast-focused non-linear video editor known for real-time, format-agnostic editing without transcoding.
 
-[![Buy](https://img.shields.io/badge/🛒_BUY_OFFICIALLY-FF0000?style=for-the-badge)](https://www.grassvalley.com/products/edius-pro/) [![Free Trial](https://img.shields.io/badge/⬇️_TRY_FREE-1E90FF?style=for-the-badge)](https://www.grassvalley.com/products/edius-pro/)
+[![Buy](https://img.shields.io/badge/🛒_FREE_OFFICIALLY-FF0000?style=for-the-badge)](https://share.google/zEMJqhTrAGnEuefuN) [![Free Trial](https://img.shields.io/badge/⬇️__FREE-1E90FF?style=for-the-badge)](https://share.google/zEMJqhTrAGnEuefuN)
 
 ---
 
@@ -40,30 +40,3 @@ EDIUS Pro is a **non-linear video editor for Windows**, originally developed by 
 | Upgrade Licenses                 | Discounted pricing for existing EDIUS owners                |
 | Cross-grade Licenses              | Reduced pricing for users switching from other NLEs           |
 
-👉 Exact current prices and regional availability: [grassvalley.com/products/edius-pro](https://www.grassvalley.com/products/edius-pro/)
-
-## 🚀 How to Get Started
-
-1. Go to the official page → [grassvalley.com/products/edius-pro](https://www.grassvalley.com/products/edius-pro/)
-2. Review the perpetual license or available upgrade/cross-grade pricing.
-3. Create/log in to your Grass Valley account.
-4. Purchase and download the installer directly from the site.
-
-## 🆓 Free Trial
-
-Grass Valley offers a **free trial** with full functionality.
-
-[![Trial](https://img.shields.io/badge/Try_it_Free-00A0DC?style=for-the-badge)](https://www.grassvalley.com/products/edius-pro/)
-
-## 📚 Learning Resources
-
-- [Official EDIUS Tutorials](https://www.grassvalley.com/support/)
-- [Grass Valley Support & Documentation](https://www.grassvalley.com/support/)
-
-## ⚠️ Disclaimer
-
-This repository does not host or distribute any Grass Valley software or license keys. It only links to official Grass Valley pages for informational and educational purposes.
-
----
-
-Made with ❤️ for broadcast editors and video professionals
